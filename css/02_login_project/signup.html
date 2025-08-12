@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Signup Page</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      body {
+        font-family: Arial, Helvetica, sans-serif;
+        background-color: rgb(242, 248, 242);
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+      .card {
+        background-color: #fff;
+        border-radius: 8px;
+        padding: 30px;
+        width: 350px;
+      }
+      h1 {
+        color: #1aa040;
+        text-align: center;
+        margin-bottom: 20px;
+      }
+      form {
+        display: flex;
+        flex-direction: column;
+      }
+
+      input {
+        margin-bottom: 15px;
+        padding: 10px;
+        border-radius: 5px;
+        background-color: #fff;
+        border: 1px solid black;
+      }
+
+      button {
+        margin-left: 50px;
+        margin-right: 50px;
+        background-color: #1aa040;
+        color: #fff;
+        font-size: 18px;
+        padding: 10px;
+        border-radius: 5px;
+      }
+      button:hover {
+        background-color: #1ec84e;
+      }
+       .names {
+        display: flex;
+        gap: 10px;
+      }
+      .first, .last {
+        width: 50%;
+      }
+      
+    </style>
+  </head>
+  <body>
+    <div class="card">
+      <h1>Signup</h1>
+      <form>
+        <input type="email" name="" id="" placeholder="email" />
+        <div class="names">
+          <input
+            type="text"
+            name=""
+            id="First"
+            class="first"
+            placeholder="First Name"
+          />
+          <input
+            type="text"
+            name=""
+            id="Last"
+            class="last"
+            placeholder="Last Name"
+          />
+        </div>
+
+        <input type="password" name="" id="" placeholder="Password" />
+        <button>Signup</button>
+      </form>
+    </div>
+  </body>
+</html>

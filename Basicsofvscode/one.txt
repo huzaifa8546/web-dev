@@ -1,0 +1,9 @@
+ctrl is command 
+ctrl  , -> settings
+ctrl shift X -> extension
+ctrl shift p -> command palette
+ctrl p -> fuuzy finder
+ctrl j -> terminal
+ctrl b -> toggle navbar
+ctrl w -> close file
+ctrl d -> selecting
